@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    background:
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
+        url("https://t3.ftcdn.net/jpg/18/18/82/92/360_F_1818829261_6gQ9dNiE4vXmftMh95VIziH0Uzj7JQP9.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
